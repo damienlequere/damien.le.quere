@@ -328,3 +328,7 @@ cite {
         width: 7.2rem;
     }
 }
+/* Works menu icons: kept in the markup, hidden for now */
+.navbar .dropdown-item svg {
+  display: none;
+}

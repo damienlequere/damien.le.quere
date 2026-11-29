@@ -22,6 +22,7 @@ const pages = {
   "cv/fr/index.html": ["cv"],
   "publications.html": ["works", "publications"],
   "projects.html": ["works", "projects"],
+  "personal-projects.html": ["works", "personal"],
   "contact.html": ["contact"],
   "lab.html": ["lab"],
 };

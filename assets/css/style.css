@@ -7,10 +7,22 @@
     --content-max-width: 900px;
 }
 
+/* Side padding grows with the screen: 20px on a 375px phone up to 32px from 640px wide
+   (Bootstrap's default is a fixed 12px). Bootstrap derives the padding as half the gutter. */
+.container {
+    --bs-gutter-x: clamp(2.5rem, 10vw, 4rem);
+}
+
 @media (min-width: 992px) {
     .container {
         max-width: var(--content-max-width);
     }
+}
+
+/* Darker page background than Bootstrap's dark default (#212529), which the navbar keeps */
+[data-bs-theme="dark"] {
+    --bs-body-bg: #121417;
+    --bs-body-bg-rgb: 18, 20, 23;
 }
 
 /* Long words and URLs in paragraphs wrap instead of overflowing small screens */
@@ -96,6 +108,12 @@ cite {
     background-color: var(--bs-body-bg);
     box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05), inset 0 -1px 0 var(--bs-border-color-translucent);
     transition: transform 0.3s;
+}
+
+/* Keep Bootstrap's dark background in the navbar and its dropdown menus */
+[data-bs-theme="dark"] .navbar {
+    --bs-body-bg: #212529;
+    --bs-body-bg-rgb: 33, 37, 41;
 }
 
 /* Move up by the navbar's own height plus its shadow */
@@ -316,7 +334,7 @@ cite {
 }
 
 /* Sub-projects nested under an experience entry: plain blocks, no decoration */
-.page-cv .subproject + .subproject {
+.page-cv .subproject+.subproject {
     margin-top: 1rem;
 }
 
@@ -346,7 +364,8 @@ cite {
         width: 7.2rem;
     }
 }
+
 /* Works menu icons: kept in the markup, hidden for now */
 .navbar .dropdown-item svg {
-  display: none;
+    display: none;
 }

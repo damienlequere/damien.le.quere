@@ -67,7 +67,6 @@ publications.html     Thesis summary and publications
 academic-projects.html  Academic projects
 personal-projects.html  Personal projects (web and mobile apps)
 contact.html          Contact
-lab.html              Lab
 partials/navbar.html  Shared navbar template (not uploaded, see `pnpm navbar`)
 
 assets/

@@ -103,7 +103,7 @@ cite {
     transform: translateY(calc(-100% - 1.5rem));
 }
 
-/* ---------- Navbar icons: Lab and GitHub links, theme toggle (see assets/js/theme.js) ---------- */
+/* ---------- Navbar icons: GitHub link, theme toggle (see assets/js/theme.js) ---------- */
 
 .navbar-icons {
     gap: 0.5rem;
@@ -116,10 +116,6 @@ cite {
 .navbar-icons .nav-link:hover,
 .navbar-icons .nav-link:focus {
     color: var(--bs-navbar-hover-color);
-}
-
-.navbar-icons .nav-link.active {
-    color: var(--bs-navbar-active-color);
 }
 
 .navbar-icons .nav-link svg {
@@ -167,17 +163,6 @@ cite {
     letter-spacing: 0.05em;
     vertical-align: 0.15em;
     opacity: 0.65;
-}
-
-/* ---------- Lab ---------- */
-
-/* Capsules have a fixed size, set by data-size in lab.html: 296px, to fit a 320px phone once
-   the .container gutters are removed. Keep the column width in sync with it. */
-.capsules {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, 296px);
-    justify-content: center;
-    gap: 1.5rem;
 }
 
 /* ---------- Content pages: resume, publications, projects ---------- */

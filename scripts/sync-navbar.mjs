@@ -24,7 +24,6 @@ const pages = {
   "academic-projects.html": ["works", "academic"],
   "personal-projects.html": ["works", "personal"],
   "contact.html": ["contact"],
-  "lab.html": ["lab"],
 };
 
 const START = "<!-- navbar:start -->";

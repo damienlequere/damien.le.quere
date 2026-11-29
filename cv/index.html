@@ -163,7 +163,8 @@
       <div class="cv-title">
         <h1 class="display-4 pb-0 mb-0">Software Engineer</h1>
         <h2 class="pt-0 mt-0 text-body-secondary">
-          R&amp;D embedded development · full stack web development
+          <!-- R&amp;D embedded development · full stack web development -->
+          R&amp;D · Full Stack Web Development
         </h2>
       </div>
 
@@ -249,13 +250,17 @@
           <h3 class="mb-3">Web app personnal project</h3>
           <p>
             Built Chronopedia, an AI-powered app that turns any
-            historical subject into an interactive timeline in 6 languages. It uses a multi-stage AI pipeline for event
-            extraction, periodization, and translation.
-            <br />
-            Python · Claude API · Next.js/React/TypeScript/Sass
-            <br />PostgreSQL · Docker Compose · Digital
-            Ocean
-          </p>
+            historical subject into an interactive timeline in 6 languages.
+            At its core is a custom <em>LLM harness</em> that drives Claude
+            through a 9-stage pipeline (event extraction, periodization,
+            review, image selection with vision, translation): parallel
+            calls, code-side validation of model outputs with targeted
+            retries, and grounding on Wikidata, Wikipedia and Wikimedia
+            Commons.</p>
+          <ul class="small">
+            <li>development : Python · Claude API · Next.js/React/TypeScript/Sass</li>
+            <li>infrastructure : PostgreSQL · Docker Compose · Digital Ocean</li>
+          </ul>
 
         </dd>
       </dl>
@@ -505,7 +510,7 @@
         </li> -->
         <li>Sport : cycling, windsurfing, badminton (7 years)</li>
         <li>Music : transverse flute (2 years), guitar (7 years), piano beginner</li>
-        <li>Music: Bach, Ravel</li>
+        <li>Music: Bach -- Scriabin</li>
         <!-- <li>Taste: Christoph Willibald Gluck, Claudio Monteverdi</li> -->
       </ul>
     </div>

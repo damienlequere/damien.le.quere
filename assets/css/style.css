@@ -19,6 +19,21 @@
     }
 }
 
+/* Navbar container side padding between the sm and lg breakpoints */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    #navbar > .container {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    #navbar > .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
 /* Darker page background than Bootstrap's dark default (#212529), which the navbar keeps */
 [data-bs-theme="dark"] {
     --bs-body-bg: #121417;

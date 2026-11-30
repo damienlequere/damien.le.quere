@@ -333,6 +333,38 @@ cite {
     }
 }
 
+/* Skills: one column on narrow phones, a 2x2 grid from 400px (languages on top, tools below).
+   A grid rather than two stacked columns, so both groups of a row start level */
+.page-cv .skills {
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: 2rem;
+    row-gap: 0.5rem;
+}
+
+@media (min-width: 400px) {
+    .page-cv .skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 768px) {
+    .page-cv .skills {
+        column-gap: 3rem;
+        row-gap: 1rem;
+    }
+}
+
+/* Smaller than the section titles, so a group title fits a half-width column on phones */
+.page-cv .skills h3 {
+    font-size: clamp(1.15rem, 1rem + 0.75vw, 1.5rem);
+    margin-bottom: 0.5rem;
+}
+
+.page-cv .skills ul {
+    padding-left: 1.25rem;
+}
+
 /* Sub-projects nested under an experience entry: plain blocks, no decoration */
 .page-cv .subproject+.subproject {
     margin-top: 1rem;
